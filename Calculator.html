@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="main">
+        <h1>Scientific Calculator</h1>
+    <div class="Calculator">
+        <input type="text" placeholder="0" id="inputfield">
+    </div>
+    <div>
+        <button class="btn operator" onclick="clearAll()">Clear</button>
+        <button onclick="deleteChar('Del')" class="btn operator">Backspace</button>
+        <button class="btn equal" onclick="equal('=')">Enter</button>
+    </div>
+    <div>
+        <button class="btn-2" onclick="checkNum('exp')">exp</button>
+        <button onclick="getValue('7')">7</button>
+        <button onclick="getValue('8')" >8</button>
+        <button onclick="getValue('9')">9</button>
+        <button class="btn-2 operator" onclick="getValue('/')">/</button> 
+    </div>
+    <div>
+        <button class="btn-2" onclick="ln('ln')">ln</button>
+        <button onclick="getValue('4')">4</button>
+        <button onclick="getValue('5')">5</button>
+        <button onclick="getValue('6')" >6</button>
+        <button class="btn-2 operator" onclick="getValue('*')">*</button>
+    </div>
+    <div>
+         <button class="btn-2 operator" onclick="getValue('sqrt')" >sqrt</button>
+        <button onclick="getValue('1')"  >1</button>
+        <button onclick="getValue('2')" >2</button>
+        <button onclick="getValue('3')"  >3</button>
+        <button class="btn-2 operator" onclick="getValue('-')" >-</button>
+    </div>
+    <div>
+         <button class="btn-2 operator" onclick="checkNum('Sq')">Sq</button>
+        <button onclick="getValue('0')" >0</button>
+        <button  onclick="getValue('.')" >.</button>
+         <button onclick="changeSign('+/-')" >+/-</button>
+        <button class="btn-2 operator" onclick="getValue('+')" >+</button>
+    </div>
+     <div>
+         <button class="btn-2" onclick="getValue('(')">(</button>
+        <button onclick="checkNum('cos')" class="trigo">cos</button>
+        <button onclick="checkNum('sin')" class="trigo">sin</button>
+         <button onclick="checkNum('tan')" class="trigo">tan</button>
+        <button class="btn-2" onclick="getValue(')')">)</button>
+    </div>
+    </div>
+</body>
+<script src="app.js"></script>
+</html>

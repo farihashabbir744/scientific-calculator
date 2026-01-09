@@ -1,0 +1,66 @@
+*{
+
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+.main{
+    width: 600px;
+background-color: rgb(17, 106, 109);
+border: 2px solid;
+    border-color: #31687e;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0px 3px 15px rgba(223, 215, 215, 0.1);
+}
+body{
+    width: 100%;
+    height: 100hv;
+    align-items: center;
+    background-color: white;
+    justify-items: center;
+}
+.calculator{
+         border: 1px solid;
+         padding: 20px;
+         border-radius: 20px;
+         background: transparent;
+}
+input{
+    width: 550px;
+    border: none;
+    padding: 24px;
+    margin: 10px;
+    box-shadow: 0px 3px 15px rgba(59, 58, 58, 0.1);
+    font-size: 40px;
+    text-align: right;
+    cursor: pointer;
+}
+button{
+    border: none;
+    width: 80px;
+    height: 60px;
+    margin: 10px;
+    border-radius: 10%;
+    color:  rgb(26, 233, 216);
+    background-color: white;
+    font-size: 22px;
+    box-shadow: -8px, -8px, 15px;
+    cursor: pointer;
+}
+.btn{
+    width: 165px;
+}
+.btn-2{
+    width: 100px;
+    background-color:#19c5ae ;
+    color: white;
+}
+.equal{
+    background-color: #d8790d;
+    color: #000;
+}
+.trigo{
+    background-color:#19c5ae ;
+    color: white;
+}
