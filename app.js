@@ -4,28 +4,15 @@ function getValue(buttonValue) {
     input.value += buttonValue;
 }
 
-function cos(form) {
-    form.display.value = Math.cos(form.display.value);
-}
 
-function sin(form) {
-    form.display.value = Math.sin(form.display.value);
-}
-
-function tan(form) {
-    form.display.value = Math.tan(form.display.value);
-}
-
-function sqrt(form) {
-    form.display.value = Math.sqrt(form.display.value);
-}
-
-function ln(form) {
-    form.display.value = Math.ln(form.display.value);
+function sqrt() {
+    var input = document.getElementById("inputfield");
+    input.value=  Math.sqrt(input.value);
 }
 
 function exp(form) {
-    form.display.value = Math.exp(form.display.value);
+     var input = document.getElementById("inputfield");
+    input.value=  Math.exp(input.value);
 }
 
 function changeSign(input) {
@@ -35,7 +22,10 @@ function changeSign(input) {
     input.value = "-" + input.value;
    }
 }
-
+function Sq(){
+    var input = document.getElementById("inputfield");
+    input.value = Math.pow(input.value,2);
+}
  function equal() {
     var input = document.getElementById("inputfield");
   
@@ -57,29 +47,21 @@ function changeSign(input) {
   
     input.value = input.value.slice(0, -1);
   }
-// Trigonometric functions
-
-//  function checkNum() {
-//     var input = document.getElementById("inputfield");
-//     return Math.cos;
-//  }
-
-//  function checkNum() {
-//     var input = document.getElementById("inputfield");
-//     return Math.sin;
-//  }
-
-//  function checkNum() {
-//     var input = document.getElementById("inputfield");
-//     return Math.tan;
-//  }
-// function
+  function tan() {
+    var input = document.getElementById("inputfield");
+    input.value=  Math.tan(input.value);
+ }
+function sin() {
+    var input = document.getElementById("inputfield");
+    input.value=  Math.sin(input.value);
+ }
+ function cos() {
+    var input = document.getElementById("inputfield");
+    input.value=  Math.cos(input.value);
+ }
 
 function ln(){
-    if(x <= 0) return "Eror: Negative Negative";
-    return Math.log(x);
+    var input = document.getElementById("inputfield");
+    input.value= Math.log(input.value);
 }
 
-function checkNum(){
-    return Math.sin();
-}
